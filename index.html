@@ -467,6 +467,54 @@ section { padding: 6rem 2rem; }
   line-height: 1.3;
 }
 
+/* DOWNLOAD DOS ATALHOS DO TECLADO */
+.sheet {
+  margin-top: 4rem;
+  scroll-margin-top: 90px;
+  padding-top: 3.5rem;
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+.sheet > * { min-width: 0; }
+.sheet-preview { display: block; border: 1px solid #2a2a2a; line-height: 0; }
+.sheet-preview img { width: 100%; height: auto; aspect-ratio: 3508 / 2480; }
+.sheet h3 { font-family: 'DM Serif Display', serif; font-size: 1.7rem; font-weight: 400; line-height: 1.2; margin-bottom: .8rem; }
+.sheet p { color: #888; font-size: .92rem; line-height: 1.7; }
+.sheet-field { border: 0; margin-top: 1.4rem; }
+.sheet-field > label, .sheet-field > legend {
+  display: block;
+  margin-bottom: .5rem;
+  font-family: 'DM Mono', monospace;
+  font-size: .72rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #999;
+}
+.sheet select {
+  width: 100%;
+  padding: .75rem .9rem;
+  background: #0f0f0f;
+  color: var(--white);
+  border: 1px solid #333;
+  border-radius: 0;
+  font: inherit;
+  font-size: 1rem;
+}
+.sheet-colors { display: flex; }
+.sheet-colors label { flex: 1; position: relative; cursor: pointer; }
+.sheet-colors input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.sheet-colors span { display: block; padding: .75rem .5rem; text-align: center; border: 1px solid #333; background: #0f0f0f; color: #999; font-size: .92rem; }
+.sheet-colors input:checked + span { background: var(--yellow); border-color: var(--yellow); color: #000; font-weight: 500; }
+.sheet select:focus-visible, .sheet-colors input:focus-visible + span, .sheet .btn-primary:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
+.sheet .btn-primary { width: 100%; justify-content: center; margin-top: 1.6rem; }
+.sheet p.sheet-note { margin-top: .8rem; font-size: .8rem; text-align: center; }
+@media (max-width: 800px) {
+  .sheet { grid-template-columns: 1fr; gap: 2rem; margin-top: 3rem; padding-top: 2.5rem; }
+}
+
 /* WORKFLOW */
 .workflow-inner {
   max-width: 900px;
@@ -1248,6 +1296,41 @@ body.mode-foto .th-foto { color:var(--yellow); }
 </div>
 
     </div>
+
+    <div class="sheet" id="atalhos">
+      <a class="sheet-preview" id="sheet-open" href="images/atalhos/StopMotionMT-pt-BR-color.png" target="_blank" rel="noopener">
+        <img id="sheet-img" src="images/atalhos/previa/pt-BR-color.webp" width="1200" height="848" loading="lazy" alt="Folha com os atalhos do teclado nos modos Animação e Fotografia" data-i18n-alt="sheet.alt">
+      </a>
+      <div>
+        <h3 data-i18n="sheet.title">Baixe os atalhos do teclado</h3>
+        <p data-i18n="sheet.p">Os modos Animação e Fotografia em uma única folha, para deixar ao lado do set. Escolha o idioma e a versão.</p>
+        <div class="sheet-field">
+          <label for="sheet-lang" data-i18n="sheet.lang">Idioma da folha</label>
+          <select id="sheet-lang" autocomplete="off">
+            <option value="pt-BR" lang="pt-BR">Português (Brasil)</option>
+            <option value="en" lang="en">English</option>
+            <option value="es" lang="es">Español</option>
+            <option value="de" lang="de">Deutsch</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="it" lang="it">Italiano</option>
+            <option value="ru" lang="ru">Русский</option>
+            <option value="ja" lang="ja">日本語</option>
+            <option value="ko" lang="ko">한국어</option>
+            <option value="zh" lang="zh">中文</option>
+            <option value="fa" lang="fa">فارسی</option>
+          </select>
+        </div>
+        <fieldset class="sheet-field">
+          <legend data-i18n="sheet.version">Versão</legend>
+          <div class="sheet-colors">
+            <label><input type="radio" name="sheet-color" value="color" autocomplete="off" checked><span data-i18n="sheet.color">Colorida</span></label>
+            <label><input type="radio" name="sheet-color" value="bw" autocomplete="off"><span data-i18n="sheet.bw">Preto e branco</span></label>
+          </div>
+        </fieldset>
+        <a class="btn-primary" id="sheet-dl" href="images/atalhos/StopMotionMT-pt-BR-color.png" download>↓ <span data-i18n="sheet.dl">Baixar imagem</span></a>
+        <p class="sheet-note" data-i18n="sheet.note">PNG em A4, 300 dpi. A versão em preto e branco economiza tinta.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1433,6 +1516,19 @@ body.mode-foto .th-foto { color:var(--yellow); }
     refreshNumpadTitles();
   }
 
+  // ── Download dos atalhos: idioma + colorida ou p&b ──
+  const sheetLang = document.getElementById('sheet-lang');
+  let sheetLangChosen = false;
+  function updateSheet() {
+    const name = sheetLang.value + '-' + document.querySelector('input[name="sheet-color"]:checked').value;
+    const file = 'images/atalhos/StopMotionMT-' + name + '.png';
+    document.getElementById('sheet-img').src = 'images/atalhos/previa/' + name + '.webp';
+    document.getElementById('sheet-open').href = file;
+    document.getElementById('sheet-dl').href = file;
+  }
+  sheetLang.addEventListener('change', () => { sheetLangChosen = true; updateSheet(); });
+  document.querySelectorAll('input[name="sheet-color"]').forEach(el => el.addEventListener('change', updateSheet));
+
   // ── i18n: PT-BR (padrão do HTML) / EN / ES ──
   (function () {
     const originalText = {};
@@ -1534,6 +1630,15 @@ body.mode-foto .th-foto { color:var(--yellow); }
         'kbd.animBtn': `Animation`,
         'kbd.fotoBtn': `Photo`,
         'kbd.key.numlock.title': `Num Lock`,
+        'sheet.title': `Download the keyboard shortcuts`,
+        'sheet.p': `Animation and Photo modes on a single sheet, to keep next to your set. Choose the language and version.`,
+        'sheet.lang': `Sheet language`,
+        'sheet.version': `Version`,
+        'sheet.color': `Color`,
+        'sheet.bw': `Black and white`,
+        'sheet.dl': `Download image`,
+        'sheet.note': `A4 PNG, 300 dpi. The black and white version saves ink.`,
+        'sheet.alt': `Sheet with the keyboard shortcuts for Animation and Photo modes`,
         'kbdref.label': `Full shortcut reference`,
         'kbdref.thKey': `Key`,
         'kbdref.thAnim': `Animation Mode`,
@@ -1666,6 +1771,15 @@ body.mode-foto .th-foto { color:var(--yellow); }
         'kbd.animBtn': `Animación`,
         'kbd.fotoBtn': `Fotografía`,
         'kbd.key.numlock.title': `Bloq Num`,
+        'sheet.title': `Descarga los atajos del teclado`,
+        'sheet.p': `Los modos Animación y Fotografía en una sola hoja, para tenerla junto al set. Elige el idioma y la versión.`,
+        'sheet.lang': `Idioma de la hoja`,
+        'sheet.version': `Versión`,
+        'sheet.color': `A color`,
+        'sheet.bw': `Blanco y negro`,
+        'sheet.dl': `Descargar imagen`,
+        'sheet.note': `PNG en A4, 300 dpi. La versión en blanco y negro ahorra tinta.`,
+        'sheet.alt': `Hoja con los atajos del teclado en los modos Animación y Fotografía`,
         'kbdref.label': `Referencia completa de atajos`,
         'kbdref.thKey': `Tecla`,
         'kbdref.thAnim': `Modo Animación`,
@@ -1769,6 +1883,12 @@ body.mode-foto .th-foto { color:var(--yellow); }
       document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.lang === lang);
       });
+
+      // A folha acompanha o idioma do site até a pessoa escolher outro
+      if (!sheetLangChosen) {
+        sheetLang.value = lang === 'pt' ? 'pt-BR' : lang;
+        updateSheet();
+      }
 
       try { localStorage.setItem('smmt_lang', lang); } catch (e) {}
     }
