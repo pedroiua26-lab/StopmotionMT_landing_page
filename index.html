@@ -361,6 +361,7 @@ section { padding: 6rem 2rem; }
 }
 .screenshot-card img {
   width: 100%;
+  height: auto;
   display: block;
   transition: transform .5s;
 }
@@ -977,7 +978,7 @@ body.mode-foto .th-foto { color:var(--yellow); }
     <div class="screenshots-grid">
 
       <div class="screenshot-card">
-        <img src="images/SMMT_print_Onion-Skin_01.jpg" data-i18n-alt="shots.onion.alt" alt="Controles de animação — Onion Skin, flipar, time-lapse">
+        <img src="images/telas/pt-BR/onion_skin.webp" data-shot="onion_skin" width="1600" height="740" loading="lazy" data-i18n-alt="shots.onion.alt" alt="Controles de animação — Onion Skin, flipar, time-lapse">
         <div class="screenshot-caption" data-i18n="shots.onion.cap">
           <strong>Controles de Animação</strong>
           Tenha acesso a todos os recursos de animação em uma interface única e intuitiva: Onion Skin, alternância entre Ao Vivo e último frame (flipar), avançar e voltar quadro a quadro, time lapse e muito mais.
@@ -985,7 +986,7 @@ body.mode-foto .th-foto { color:var(--yellow); }
       </div>
 
       <div class="screenshot-card">
-        <img src="images/SMMT_print_Foto-Manua_04.jpg" data-i18n-alt="shots.camera.alt" alt="Controles de câmera — foco, ISO, velocidade, WB no modo manual">
+        <img src="images/telas/pt-BR/fotografia_manual.webp" data-shot="fotografia_manual" width="1600" height="740" loading="lazy" data-i18n-alt="shots.camera.alt" alt="Controles de câmera — foco, ISO, velocidade, WB no modo manual">
         <div class="screenshot-caption" data-i18n="shots.camera.cap">
           <strong>Controles de Câmera</strong>
           Na lateral direita, o botão quadrado alterna entre as funções de Fotografia e Animação. No modo Fotografia, temos acesso aos botões de foco (Travar Foco, Foco Touch, Auto Foco) e às configurações de fotografia. Alterne entre os modos Automático e Manual para encontrar a luz ideal. Controle toda a fotografia com o modo Manual, ajustando White Balance, velocidade e ISO — tudo acessível sempre no mesmo painel, e também remotamente utilizando um teclado externo.
@@ -993,7 +994,7 @@ body.mode-foto .th-foto { color:var(--yellow); }
       </div>
 
       <div class="screenshot-card">
-        <img src="images/SMMT_print_Ocultar_03.jpg" data-i18n-alt="shots.hide.alt" alt="Ocultar botões — interface limpa com grid">
+        <img src="images/telas/pt-BR/tela_limpa.webp" data-shot="tela_limpa" width="1600" height="740" loading="lazy" data-i18n-alt="shots.hide.alt" alt="Ocultar botões — interface limpa">
         <div class="screenshot-caption" data-i18n="shots.hide.cap">
           <strong>Ocultar Botões</strong>
           Interface limpa, para visualização mais clara de todos os detalhes da cena, utilizando a função Ocultar Botões (botão do "olho" na lateral direita). Opções de grid para guiar a composição e auxiliar nos enquadramentos.
@@ -1001,7 +1002,7 @@ body.mode-foto .th-foto { color:var(--yellow); }
       </div>
 
       <div class="screenshot-card">
-        <img src="images/SMMT_print_Timeline-simples_05.jpg" data-i18n-alt="shots.timeline.alt" alt="Timeline com miniaturas numeradas e opções de edição">
+        <img src="images/telas/pt-BR/timeline_simples.webp" data-shot="timeline_simples" width="1600" height="740" loading="lazy" data-i18n-alt="shots.timeline.alt" alt="Timeline com miniaturas numeradas e opções de edição">
         <div class="screenshot-caption" data-i18n="shots.timeline.cap">
           <strong>Timeline com Miniaturas</strong>
           Miniaturas numeradas, com opções de selecionar trecho, copiar e colar trechos ou frames individuais — edição completa na linha do tempo, tudo acessível pelo botão de "filme", no canto inferior da lateral esquerda. Pressionando e segurando a miniatura de um frame específico na linha do tempo, é possível aumentar a sua duração escolhendo o número de frames repetidos.
@@ -1009,7 +1010,7 @@ body.mode-foto .th-foto { color:var(--yellow); }
       </div>
 
       <div class="screenshot-card">
-        <img src="images/SMMT_print_Vide-Audio_06.jpg" data-i18n-alt="shots.avref.alt" alt="Áudios e vídeos de referência — timeline avançada com trilhas">
+        <img src="images/telas/pt-BR/timeline_avancada.webp" data-shot="timeline_avancada" width="1600" height="740" loading="lazy" data-i18n-alt="shots.avref.alt" alt="Áudios e vídeos de referência — timeline avançada com trilhas">
         <div class="screenshot-caption" data-i18n="shots.avref.cap">
           <strong>Áudios e Vídeos de Referência</strong>
           Carregue vídeos e áudios de referência, edite no app e exporte cenas com vídeos sobrepostos e/ou sonorizadas. É possível ouvir o áudio quadro a quadro, o que possibilita a animação em sincronia com trilhas sonoras e com diálogos, para fazer sincronia labial (lip sync).
@@ -1017,10 +1018,26 @@ body.mode-foto .th-foto { color:var(--yellow); }
       </div>
 
       <div class="screenshot-card">
-        <img src="images/SMMT_print_Menu_07.jpg" data-i18n-alt="shots.menu.alt" alt="Menu lateral — nova cena, carregar, importar, exportar">
-        <div class="screenshot-caption" data-i18n="shots.menu.cap">
-          <strong>Menu Lateral</strong>
-          No menu lateral você encontra as principais opções: criar nova cena, carregar cena, importar referências e exportar cenas, nos formatos de vídeo e sequência de imagens.
+        <img src="images/telas/pt-BR/desenho_aceleracao.webp" data-shot="desenho_aceleracao" width="1600" height="740" loading="lazy" data-i18n-alt="shots.draw.alt" alt="Desenho de trajetória com curva de aceleração e marcas de frames">
+        <div class="screenshot-caption" data-i18n="shots.draw.cap">
+          <strong>Trajetórias com Aceleração</strong>
+          Desenhe a trajetória do movimento em linhas vetoriais sobre a imagem: retas, curvas ou à mão livre. As marcas mostram onde posicionar o objeto a cada frame, e a curva ajusta a aceleração e a desaceleração: marcas mais próximas, movimento mais lento; mais afastadas, mais rápido. O desenho é só um guia e não aparece no vídeo exportado.
+        </div>
+      </div>
+
+      <div class="screenshot-card">
+        <img src="images/telas/pt-BR/legenda_dos_botoes.webp" data-shot="legenda_dos_botoes" width="1600" height="740" loading="lazy" data-i18n-alt="shots.help.alt" alt="Guia dos botões — legendas sobre a tela do app">
+        <div class="screenshot-caption" data-i18n="shots.help.cap">
+          <strong>Legendas dos Botões</strong>
+          Toque em “?” para ver, na própria tela, o que cada botão faz, o que muda ao segurar por 1 segundo e qual é a tecla de atalho no teclado externo. Há um guia para cada modo e também para a timeline.
+        </div>
+      </div>
+
+      <div class="screenshot-card">
+        <img src="images/telas/pt-BR/inserir_ao_vivo.webp" data-shot="inserir_ao_vivo" width="1600" height="740" loading="lazy" data-i18n-alt="shots.live.alt" alt="Inserir Ao Vivo — captura de frames no meio da animação">
+        <div class="screenshot-caption" data-i18n="shots.live.cap">
+          <strong>Inserir Ao Vivo</strong>
+          Faltou um frame no meio da cena? Vá até o ponto desejado e segure o botão Capturar (ou a tecla Enter) por 1 segundo: a borda azul indica que as novas capturas entram ali, sem precisar refazer o que vem depois.
         </div>
       </div>
 
@@ -1573,14 +1590,18 @@ body.mode-foto .th-foto { color:var(--yellow); }
         'shots.onion.cap': `<strong>Animation Controls</strong>Access all animation features in one intuitive interface: Onion Skin, switching between Live and the last frame (flip), stepping forward and back frame by frame, time-lapse and much more.`,
         'shots.camera.alt': `Camera controls — focus, ISO, shutter speed, WB in manual mode`,
         'shots.camera.cap': `<strong>Camera Controls</strong>On the right side, the square button switches between Photo and Animation functions. In Photo mode, you get access to the focus buttons (Lock Focus, Touch Focus, Auto Focus) and photo settings. Switch between Automatic and Manual modes to find the ideal light. Control every aspect of the photo with Manual mode, adjusting White Balance, shutter speed and ISO — all accessible on the same panel, and also remotely using an external keyboard.`,
-        'shots.hide.alt': `Hide buttons — clean interface with grid`,
+        'shots.hide.alt': `Hide buttons — clean interface`,
         'shots.hide.cap': `<strong>Hide Buttons</strong>A clean interface for a clearer view of every detail of the scene, using the Hide Buttons feature (the "eye" button on the right side). Grid options to guide composition and help with framing.`,
         'shots.timeline.alt': `Timeline with numbered thumbnails and editing options`,
         'shots.timeline.cap': `<strong>Timeline with Thumbnails</strong>Numbered thumbnails, with options to select a section, copy and paste sections or individual frames — full timeline editing, all accessible from the "film" button in the bottom corner of the left sidebar. Pressing and holding a specific frame's thumbnail in the timeline lets you increase its duration by choosing the number of repeated frames.`,
         'shots.avref.alt': `Reference audio and video — advanced timeline with tracks`,
         'shots.avref.cap': `<strong>Reference Audio and Video</strong>Load reference videos and audio, edit them in the app and export scenes with overlaid video and/or sound. You can listen to the audio frame by frame, which makes it possible to animate in sync with soundtracks and dialogue, for lip sync.`,
-        'shots.menu.alt': `Side menu — new scene, load, import, export`,
-        'shots.menu.cap': `<strong>Side Menu</strong>In the side menu you'll find the main options: create a new scene, load a scene, import references and export scenes as video or an image sequence.`,
+        'shots.draw.alt': `Motion path drawing with acceleration curve and frame marks`,
+        'shots.draw.cap': `<strong>Motion Paths with Acceleration</strong>Draw the path of the movement as vector lines over the image: straight, curved or freehand. The marks show where to place the object on each frame, and the curve adjusts acceleration and deceleration: marks closer together, slower movement; further apart, faster. The drawing is only a guide and does not appear in the exported video.`,
+        'shots.help.alt': `Button guide — captions over the app screen`,
+        'shots.help.cap': `<strong>Button Captions</strong>Tap “?” to see, right on the screen, what each button does, what changes when you hold it for 1 second and which key triggers it on the external keyboard. There is a guide for each mode and for the timeline too.`,
+        'shots.live.alt': `Insert Live — capturing frames in the middle of the animation`,
+        'shots.live.cap': `<strong>Insert Live</strong>Missing a frame in the middle of the scene? Go to the point you want and hold the Capture button (or the Enter key) for 1 second: the blue border shows that new captures go in right there, with no need to redo what comes after.`,
         'news.label': `What’s new`,
         'news.title': `New in version 1.3.`,
         'news.draw.name': `Vector drawing`,
@@ -1714,14 +1735,18 @@ body.mode-foto .th-foto { color:var(--yellow); }
         'shots.onion.cap': `<strong>Controles de Animación</strong>Accede a todos los recursos de animación en una interfaz única e intuitiva: Onion Skin, alternancia entre En Vivo y el último frame (flip), avanzar y retroceder cuadro a cuadro, time-lapse y mucho más.`,
         'shots.camera.alt': `Controles de cámara — enfoque, ISO, velocidad, WB en modo manual`,
         'shots.camera.cap': `<strong>Controles de Cámara</strong>En el lateral derecho, el botón cuadrado alterna entre las funciones de Fotografía y Animación. En el modo Fotografía, tienes acceso a los botones de enfoque (Bloquear Enfoque, Enfoque Táctil, Enfoque Automático) y a los ajustes de fotografía. Alterna entre los modos Automático y Manual para encontrar la luz ideal. Controla toda la fotografía con el modo Manual, ajustando el Balance de Blancos, la velocidad y el ISO — todo accesible siempre en el mismo panel, y también de forma remota usando un teclado externo.`,
-        'shots.hide.alt': `Ocultar botones — interfaz limpia con cuadrícula`,
+        'shots.hide.alt': `Ocultar botones — interfaz limpia`,
         'shots.hide.cap': `<strong>Ocultar Botones</strong>Interfaz limpia para una visualización más clara de todos los detalles de la escena, usando la función Ocultar Botones (el botón de "ojo" en el lateral derecho). Opciones de cuadrícula para guiar la composición y ayudar con el encuadre.`,
         'shots.timeline.alt': `Línea de tiempo con miniaturas numeradas y opciones de edición`,
         'shots.timeline.cap': `<strong>Línea de Tiempo con Miniaturas</strong>Miniaturas numeradas, con opciones para seleccionar un tramo, copiar y pegar tramos o frames individuales — edición completa en la línea de tiempo, todo accesible desde el botón de "película" en la esquina inferior del lateral izquierdo. Manteniendo presionada la miniatura de un frame específico en la línea de tiempo, puedes aumentar su duración eligiendo el número de frames repetidos.`,
         'shots.avref.alt': `Audios y vídeos de referencia — línea de tiempo avanzada con pistas`,
         'shots.avref.cap': `<strong>Audios y Vídeos de Referencia</strong>Carga vídeos y audios de referencia, edítalos en la app y exporta escenas con vídeos superpuestos y/o sonorizadas. Es posible escuchar el audio cuadro a cuadro, lo que permite animar en sincronía con bandas sonoras y diálogos, para hacer sincronía labial (lip sync).`,
-        'shots.menu.alt': `Menú lateral — nueva escena, cargar, importar, exportar`,
-        'shots.menu.cap': `<strong>Menú Lateral</strong>En el menú lateral encuentras las principales opciones: crear nueva escena, cargar escena, importar referencias y exportar escenas en formato de vídeo o secuencia de imágenes.`,
+        'shots.draw.alt': `Dibujo de trayectoria con curva de aceleración y marcas de frames`,
+        'shots.draw.cap': `<strong>Trayectorias con Aceleración</strong>Dibuja la trayectoria del movimiento con líneas vectoriales sobre la imagen: rectas, curvas o a mano alzada. Las marcas muestran dónde colocar el objeto en cada frame, y la curva ajusta la aceleración y la desaceleración: marcas más juntas, movimiento más lento; más separadas, más rápido. El dibujo es solo una guía y no aparece en el vídeo exportado.`,
+        'shots.help.alt': `Guía de botones — leyendas sobre la pantalla de la app`,
+        'shots.help.cap': `<strong>Leyendas de los Botones</strong>Toca “?” para ver, en la propia pantalla, qué hace cada botón, qué cambia al mantenerlo presionado 1 segundo y cuál es su tecla en el teclado externo. Hay una guía para cada modo y también para la línea de tiempo.`,
+        'shots.live.alt': `Insertar En Vivo — captura de frames en medio de la animación`,
+        'shots.live.cap': `<strong>Insertar En Vivo</strong>¿Faltó un frame en medio de la escena? Ve al punto deseado y mantén presionado el botón Capturar (o la tecla Enter) durante 1 segundo: el borde azul indica que las nuevas capturas entran ahí, sin tener que rehacer lo que viene después.`,
         'news.label': `Novedades`,
         'news.title': `Nuevo en la versión 1.3.`,
         'news.draw.name': `Dibujo vectorial`,
@@ -1882,6 +1907,13 @@ body.mode-foto .th-foto { color:var(--yellow); }
 
       document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+
+      // Capturas de tela no idioma do site
+      const shotDir = 'images/telas/' + (lang === 'pt' ? 'pt-BR' : lang) + '/';
+      document.querySelectorAll('[data-shot]').forEach(el => {
+        const src = shotDir + el.dataset.shot + '.webp';
+        if (el.getAttribute('src') !== src) el.setAttribute('src', src);
       });
 
       // A folha acompanha o idioma do site até a pessoa escolher outro
