@@ -1,0 +1,162 @@
+{
+  "titulo": "Keyboard shortcuts",
+  "troca": "The {/} key toggles Animation and Photo",
+  "modo": "{} Mode",
+  "animacao": "Animation",
+  "fotografia": "Photo",
+  "arquivo_animacao": "keyboard-shortcuts-animation-en",
+  "arquivo_fotografia": "keyboard-shortcuts-photo-en",
+  "arquivo_imprimir": "-printable",
+  "etiqueta_segurar": "1 sec",
+  "legenda_segurar": "hold the key for 1 second",
+  "legenda_muda": "changes with the mode",
+  "legenda_igual": "same in both modes",
+  "botao_wb": "WB",
+  "botao_iso": "ISO",
+  "botao_vel": "Vel",
+  "botao_fps": "FPS",
+  "tecla_num": "Num",
+  "tecla_backspace": "Backspace",
+  "tecla_enter": "Enter",
+  "teclas_iguais": {
+    "num": {
+      "nome": "Num Lock",
+      "detalhe": "Not used by the app",
+      "segurar": ""
+    },
+    "*": {
+      "nome": "Undo",
+      "detalhe": "",
+      "segurar": "redo"
+    },
+    "bs": {
+      "nome": "Delete frame",
+      "detalhe": "",
+      "segurar": ""
+    },
+    "1": {
+      "nome": "Back",
+      "detalhe": "Previous frame\nHold to repeat",
+      "segurar": ""
+    },
+    "2": {
+      "nome": "Forward",
+      "detalhe": "Next frame\nHold to repeat",
+      "segurar": ""
+    },
+    "3": {
+      "nome": "Live",
+      "detalhe": "Jumps to the camera",
+      "segurar": "first frame"
+    },
+    "enter": {
+      "nome": "Capture",
+      "detalhe": "Shoots a frame",
+      "segurar": "Insert Live\n(only while viewing\na frame)"
+    },
+    "0": {
+      "nome": "Play / Pause",
+      "detalhe": "Plays the animation",
+      "segurar": "options: loop, segment or loop + segment\n+ and − select"
+    },
+    ".": {
+      "nome": "Hide buttons",
+      "detalhe": "",
+      "segurar": "options\n+ and − select\ndot confirms"
+    }
+  },
+  "teclas_animacao": {
+    "/": {
+      "nome": "Photo mode",
+      "detalhe": "",
+      "segurar": "button guide"
+    },
+    "7": {
+      "nome": "Timeline",
+      "detalhe": "Press 1: simple\nPress 2: advanced\nPress 3: closes",
+      "segurar": ""
+    },
+    "8": {
+      "nome": "Time-lapse",
+      "detalhe": "+ and − set the interval",
+      "segurar": "turn off screen"
+    },
+    "9": {
+      "nome": "Duplicate frame",
+      "detalhe": "Enter confirms\n* cancels",
+      "segurar": "hold frame"
+    },
+    "−": {
+      "nome": "Decrease FPS",
+      "detalhe": "Or the active value",
+      "segurar": ""
+    },
+    "4": {
+      "nome": "Flip",
+      "detalhe": "Toggles frame and live\n+ and − speed",
+      "segurar": ""
+    },
+    "5": {
+      "nome": "Onion skin",
+      "detalhe": "+ and − opacity",
+      "segurar": "options\n+ and − select\n5 confirms"
+    },
+    "6": {
+      "nome": "Grid",
+      "detalhe": "+ and − change shape",
+      "segurar": ""
+    },
+    "+": {
+      "nome": "Increase FPS",
+      "detalhe": "Or the active value",
+      "segurar": ""
+    }
+  },
+  "teclas_fotografia": {
+    "/": {
+      "nome": "Animation mode",
+      "detalhe": "",
+      "segurar": "button guide"
+    },
+    "7": {
+      "nome": "Manual / Auto",
+      "detalhe": "Switches between them",
+      "segurar": "locks the image"
+    },
+    "8": {
+      "nome": "Zoom",
+      "detalhe": "+ zooms in, − out",
+      "segurar": "locks the zoom"
+    },
+    "9": {
+      "nome": "Focus",
+      "detalhe": "+ and − adjust focus",
+      "segurar": "locks the focus"
+    },
+    "−": {
+      "nome": "Decrease",
+      "detalhe": "The active setting",
+      "segurar": ""
+    },
+    "4": {
+      "nome": "WB",
+      "detalhe": "White balance\nManual only\n+ and − select",
+      "segurar": ""
+    },
+    "5": {
+      "nome": "ISO",
+      "detalhe": "Light sensitivity\nManual only\n+ and − select",
+      "segurar": ""
+    },
+    "6": {
+      "nome": "Shutter / EV",
+      "detalhe": "Manual: shutter\nAutomatic: exposure\n+ and − select",
+      "segurar": ""
+    },
+    "+": {
+      "nome": "Increase",
+      "detalhe": "The active setting",
+      "segurar": ""
+    }
+  }
+}

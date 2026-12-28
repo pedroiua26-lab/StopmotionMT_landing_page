@@ -1,0 +1,162 @@
+{
+  "titulo": "Atajos del teclado",
+  "troca": "La tecla {/} alterna entre Animación y Fotografía",
+  "modo": "Modo",
+  "animacao": "Animación",
+  "fotografia": "Fotografía",
+  "arquivo_animacao": "atajos-teclado-animacion-es",
+  "arquivo_fotografia": "atajos-teclado-fotografia-es",
+  "arquivo_imprimir": "-para-imprimir",
+  "etiqueta_segurar": "1 s",
+  "legenda_segurar": "mantener la tecla 1 segundo",
+  "legenda_muda": "cambia según el modo",
+  "legenda_igual": "igual en los dos modos",
+  "botao_wb": "WB",
+  "botao_iso": "ISO",
+  "botao_vel": "Vel",
+  "botao_fps": "FPS",
+  "tecla_num": "Num",
+  "tecla_backspace": "Backspace",
+  "tecla_enter": "Enter",
+  "teclas_iguais": {
+    "num": {
+      "nome": "Bloq Num",
+      "detalhe": "La app no la usa",
+      "segurar": ""
+    },
+    "*": {
+      "nome": "Deshacer",
+      "detalhe": "",
+      "segurar": "rehacer"
+    },
+    "bs": {
+      "nome": "Borrar frame",
+      "detalhe": "",
+      "segurar": ""
+    },
+    "1": {
+      "nome": "Retroceder",
+      "detalhe": "Frame anterior\nMantener para repetir",
+      "segurar": ""
+    },
+    "2": {
+      "nome": "Avanzar",
+      "detalhe": "Frame siguiente\nMantener para repetir",
+      "segurar": ""
+    },
+    "3": {
+      "nome": "En vivo",
+      "detalhe": "Salta a la cámara",
+      "segurar": "primer frame"
+    },
+    "enter": {
+      "nome": "Capturar",
+      "detalhe": "Fotografía un frame",
+      "segurar": "Insertar En Vivo\n(solo al ver un frame)"
+    },
+    "0": {
+      "nome": "Play / Pausa",
+      "detalhe": "Reproduce la animación",
+      "segurar": "opciones: loop, segmento o loop + segmento\n+ y − seleccionan"
+    },
+    ".": {
+      "nome": "Ocultar botones",
+      "detalhe": "",
+      "segurar": "opciones\n+ y − seleccionan\npunto confirma"
+    }
+  },
+  "teclas_animacao": {
+    "/": {
+      "nome": "Modo Fotografía",
+      "detalhe": "",
+      "segurar": "guía de botones"
+    },
+    "7": {
+      "nome": "Línea de tiempo",
+      "detalhe": "Toque 1: simple\nToque 2: avanzada\nToque 3: cierra",
+      "segurar": ""
+    },
+    "8": {
+      "nome": "Time-lapse",
+      "detalhe": "+ y − el intervalo",
+      "segurar": "apagar pantalla"
+    },
+    "9": {
+      "nome": "Duplicar frame",
+      "detalhe": "Enter confirma\n* cancela",
+      "segurar": "repetir frame"
+    },
+    "−": {
+      "nome": "Disminuir FPS",
+      "detalhe": "O el valor activo",
+      "segurar": ""
+    },
+    "4": {
+      "nome": "Flip",
+      "detalhe": "Alterna frame y en vivo\n+ y − velocidad",
+      "segurar": ""
+    },
+    "5": {
+      "nome": "Onion skin",
+      "detalhe": "+ y − opacidad",
+      "segurar": "opciones\n+ y − seleccionan\n5 confirma"
+    },
+    "6": {
+      "nome": "Cuadrícula",
+      "detalhe": "+ y − el formato",
+      "segurar": ""
+    },
+    "+": {
+      "nome": "Aumentar FPS",
+      "detalhe": "O el valor activo",
+      "segurar": ""
+    }
+  },
+  "teclas_fotografia": {
+    "/": {
+      "nome": "Modo Animación",
+      "detalhe": "",
+      "segurar": "guía de botones"
+    },
+    "7": {
+      "nome": "Manual / Auto",
+      "detalhe": "Alterna los dos modos",
+      "segurar": "bloquea la imagen"
+    },
+    "8": {
+      "nome": "Zoom",
+      "detalhe": "+ acerca, − aleja",
+      "segurar": "bloquea el zoom"
+    },
+    "9": {
+      "nome": "Enfoque",
+      "detalhe": "+ y − ajustan",
+      "segurar": "bloquea el enfoque"
+    },
+    "−": {
+      "nome": "Disminuir",
+      "detalhe": "El valor del ajuste activo",
+      "segurar": ""
+    },
+    "4": {
+      "nome": "WB",
+      "detalhe": "Balance de blancos\nSolo en Manual\n+ y − seleccionan",
+      "segurar": ""
+    },
+    "5": {
+      "nome": "ISO",
+      "detalhe": "Sensibilidad a la luz\nSolo en Manual\n+ y − seleccionan",
+      "segurar": ""
+    },
+    "6": {
+      "nome": "Vel / EV",
+      "detalhe": "Manual: obturador\nAutomático: exposición\n+ y − seleccionan",
+      "segurar": ""
+    },
+    "+": {
+      "nome": "Aumentar",
+      "detalhe": "El valor del ajuste activo",
+      "segurar": ""
+    }
+  }
+}

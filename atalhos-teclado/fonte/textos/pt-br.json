@@ -1,0 +1,162 @@
+{
+  "titulo": "Atalhos do teclado",
+  "troca": "A tecla {/} alterna entre Animação e Fotografia",
+  "modo": "Modo",
+  "animacao": "Animação",
+  "fotografia": "Fotografia",
+  "arquivo_animacao": "atalhos-teclado-animacao-pt-br",
+  "arquivo_fotografia": "atalhos-teclado-fotografia-pt-br",
+  "arquivo_imprimir": "-para-imprimir",
+  "etiqueta_segurar": "1 seg",
+  "legenda_segurar": "pressionar a tecla por 1 segundo",
+  "legenda_muda": "muda conforme o modo",
+  "legenda_igual": "igual nos dois modos",
+  "botao_wb": "WB",
+  "botao_iso": "ISO",
+  "botao_vel": "Vel",
+  "botao_fps": "FPS",
+  "tecla_num": "Num",
+  "tecla_backspace": "Backspace",
+  "tecla_enter": "Enter",
+  "teclas_iguais": {
+    "num": {
+      "nome": "Num Lock",
+      "detalhe": "Não é usada pelo app",
+      "segurar": ""
+    },
+    "*": {
+      "nome": "Desfazer",
+      "detalhe": "",
+      "segurar": "refazer"
+    },
+    "bs": {
+      "nome": "Apagar frame",
+      "detalhe": "",
+      "segurar": ""
+    },
+    "1": {
+      "nome": "Voltar",
+      "detalhe": "Frame anterior\nSegure para repetir",
+      "segurar": ""
+    },
+    "2": {
+      "nome": "Avançar",
+      "detalhe": "Próximo frame\nSegure para repetir",
+      "segurar": ""
+    },
+    "3": {
+      "nome": "Ao vivo",
+      "detalhe": "Pula para a câmera",
+      "segurar": "primeiro frame"
+    },
+    "enter": {
+      "nome": "Capturar",
+      "detalhe": "Fotografa um frame",
+      "segurar": "Inserir Ao Vivo\n(só ao ver um frame)"
+    },
+    "0": {
+      "nome": "Play / Pausa",
+      "detalhe": "Reproduz a animação",
+      "segurar": "opções: loop, trecho ou loop + trecho\n+ e − selecionam"
+    },
+    ".": {
+      "nome": "Esconder botões",
+      "detalhe": "",
+      "segurar": "opções\n+ e − selecionam\nponto confirma"
+    }
+  },
+  "teclas_animacao": {
+    "/": {
+      "nome": "Modo Fotografia",
+      "detalhe": "",
+      "segurar": "guia dos botões"
+    },
+    "7": {
+      "nome": "Timeline",
+      "detalhe": "Toque 1: simples\nToque 2: avançada\nToque 3: fecha",
+      "segurar": ""
+    },
+    "8": {
+      "nome": "Time-lapse",
+      "detalhe": "+ e − mudam o intervalo",
+      "segurar": "apagar a tela"
+    },
+    "9": {
+      "nome": "Duplicar frame",
+      "detalhe": "Enter confirma\n* cancela",
+      "segurar": "repetir frame"
+    },
+    "−": {
+      "nome": "Diminuir FPS",
+      "detalhe": "Ou o valor ativo",
+      "segurar": ""
+    },
+    "4": {
+      "nome": "Flip",
+      "detalhe": "Alterna frame e ao vivo\n+ e − velocidade",
+      "segurar": ""
+    },
+    "5": {
+      "nome": "Onion skin",
+      "detalhe": "+ e − opacidade",
+      "segurar": "opções\n+ e − selecionam\n5 confirma"
+    },
+    "6": {
+      "nome": "Grid",
+      "detalhe": "+ e − mudam o formato",
+      "segurar": ""
+    },
+    "+": {
+      "nome": "Aumentar FPS",
+      "detalhe": "Ou o valor ativo",
+      "segurar": ""
+    }
+  },
+  "teclas_fotografia": {
+    "/": {
+      "nome": "Modo Animação",
+      "detalhe": "",
+      "segurar": "guia dos botões"
+    },
+    "7": {
+      "nome": "Manual / Auto",
+      "detalhe": "Alterna os dois modos",
+      "segurar": "trava a imagem"
+    },
+    "8": {
+      "nome": "Zoom",
+      "detalhe": "+ aproxima, − afasta",
+      "segurar": "trava o zoom"
+    },
+    "9": {
+      "nome": "Foco",
+      "detalhe": "+ e − ajustam o foco",
+      "segurar": "trava o foco"
+    },
+    "−": {
+      "nome": "Diminuir",
+      "detalhe": "O valor do ajuste ativo",
+      "segurar": ""
+    },
+    "4": {
+      "nome": "WB",
+      "detalhe": "Balanço de branco\nSó no Manual\n+ e − selecionam",
+      "segurar": ""
+    },
+    "5": {
+      "nome": "ISO",
+      "detalhe": "Sensibilidade à luz\nSó no Manual\n+ e − selecionam",
+      "segurar": ""
+    },
+    "6": {
+      "nome": "Vel / EV",
+      "detalhe": "Manual: obturador\nAutomático: exposição\n+ e − selecionam",
+      "segurar": ""
+    },
+    "+": {
+      "nome": "Aumentar",
+      "detalhe": "O valor do ajuste ativo",
+      "segurar": ""
+    }
+  }
+}
