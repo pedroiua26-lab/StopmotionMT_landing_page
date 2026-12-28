@@ -1935,6 +1935,13 @@ body.mode-foto .th-foto { color:var(--yellow); }
       ru: 'family=Playfair+Display:ital@0;1&family=PT+Mono',
       fa: 'family=Vazirmatn:wght@400;500;600',
     };
+    // App Store no idioma do site: a loja dos EUA aceita alguns idiomas no link;
+    // alemão, italiano e japonês só existem na loja do país; persa fica em inglês
+    const APP_STORE = {
+      pt: ['us', '?l=pt-BR'], en: ['us', ''], es: ['us', '?l=es-MX'], fr: ['us', '?l=fr-FR'],
+      ru: ['us', '?l=ru'], ko: ['us', '?l=ko'], zh: ['us', '?l=zh-Hans-CN'],
+      de: ['de', ''], it: ['it', ''], ja: ['jp', ''], fa: ['us', ''],
+    };
     const siteLang = document.getElementById('site-lang');
     const LANGS = [...siteLang.options].map(o => o.value);
     let wantedLang = null;
@@ -1997,6 +2004,11 @@ body.mode-foto .th-foto { color:var(--yellow); }
       siteLang.value = lang;
       document.querySelector('.lang-name').textContent = siteLang.selectedOptions[0].textContent;
       document.querySelector('.lang-code').textContent = lang.toUpperCase();
+
+      const [store, query] = APP_STORE[lang];
+      document.querySelectorAll('a[href^="https://apps.apple.com/"]').forEach(a => {
+        a.href = 'https://apps.apple.com/' + store + '/app/stop-motion-mt/id6778656615' + query;
+      });
 
       // Capturas de tela no idioma do site
       const shotDir = 'images/telas/' + (lang === 'pt' ? 'pt-BR' : lang) + '/';
