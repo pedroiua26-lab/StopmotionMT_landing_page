@@ -653,6 +653,38 @@ section { padding: 6rem 2rem; }
   margin-top: 1.2rem;
 }
 
+/* BIOGRAFIA E CONTATO */
+.bio {
+  max-width: 900px;
+  margin: 3.5rem auto 0;
+  padding-top: 3rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  gap: 2.5rem;
+  align-items: flex-start;
+}
+.bio-photo {
+  flex: none;
+  width: 130px; height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.bio-text { display: grid; gap: .9rem; }
+.bio-text .section-body { max-width: none; }
+.contact-section { text-align: center; }
+.contact-section .section-body { max-width: 520px; margin: 0 auto 1.8rem; }
+.contact-email {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: clamp(1rem, 4.4vw, 1.35rem);
+  color: var(--yellow);
+  text-underline-offset: .35em;
+}
+.contact-email:hover { color: var(--white); }
+@media (max-width: 600px) {
+  .bio { flex-direction: column; align-items: center; gap: 1.6rem; margin-top: 2.4rem; padding-top: 2.4rem; }
+}
+
 /* CTA FINAL */
 .cta-section {
   text-align: center;
@@ -1498,7 +1530,7 @@ body.mode-foto .th-foto { color:var(--yellow); }
     <img class="about-logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" alt="Pedro Iuá">
     <div>
       <div class="section-label" data-i18n="about.label">Sobre o criador</div>
-      <blockquote data-i18n="about.quote">"Animador profissional com 28 anos de experiência. Fiz o app que eu sempre quis ter para animar e ensinar animação."</blockquote>
+      <blockquote data-i18n="about.quote">"Fiz o app que eu sempre quis ter para animar e ensinar animação."</blockquote>
       <p class="section-body" data-i18n="about.p1">
         Stop Motion MT foi desenvolvido por <strong style="color:#bbb">Pedro Iuá</strong>, animador brasileiro. Cada funcionalidade vem de uma necessidade real da animação profissional — testada em hardware real, aperfeiçoada continuamente em um fluxo real de trabalho.
       </p>
@@ -1508,6 +1540,23 @@ body.mode-foto .th-foto { color:var(--yellow); }
       <div class="dev-meta" data-i18n="about.meta">Rio de Janeiro · Brasil · Pedro Iuá · 2026</div>
     </div>
   </div>
+  <div class="bio">
+    <img class="bio-photo" src="images/pedro-iua.webp" width="360" height="360" loading="lazy" data-i18n-alt="bio.alt" alt="Retrato de Pedro Iuá, com bonecos de animação na estante ao fundo">
+    <div class="bio-text">
+      <p class="section-body" data-i18n="bio.p1">Pedro Iuá nasceu no estado do Rio de Janeiro, em Saquarema, e começou na animação em 1998. Já animou 2D tradicional, areia, pessoas, lagosta cozida e muita massa de modelar.</p>
+      <p class="section-body" data-i18n="bio.p2">Em 2019 lançou seu mais recente curta-metragem, "Contra-Filé" (14 min.), premiado no Brasil e no exterior. Nele foi responsável pelo roteiro, direção, fotografia, direção de arte, construção dos bonecos e toda a animação.</p>
+      <p class="section-body" data-i18n="bio.p3">Desde o início dedicou-se também ao ensino da animação. Seu primeiro trabalho foi como monitor na oficina de massinha do festival Anima Mundi, onde aprendeu grande parte do que sabe. Foi professor da pós-graduação em animação pela PUC-Rio, e ao longo dos anos ministrou cursos livres de animação e construção de bonecos.</p>
+      <p class="section-body" data-i18n="bio.p4">Atualmente está produzindo seu primeiro longa-metragem, <em>As Outras Pessoas</em>, onde trabalha como diretor, roteirista, animador e construtor de bonecos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="contact-section">
+  <div class="section-label" data-i18n="contact.label">Contato</div>
+  <h2 class="section-title" data-i18n="contact.title">Fale <em style="color:var(--yellow)">comigo.</em></h2>
+  <p class="section-body" data-i18n="contact.p">Tem uma dúvida, uma sugestão ou uma ideia para melhorar o app? Encontrou um bug? Escreva para mim.</p>
+  <a class="contact-email" dir="ltr" href="mailto:contato@pedroiua.com.br">contato@pedroiua.com.br</a>
 </section>
 
 <!-- CTA FINAL -->
@@ -1752,10 +1801,18 @@ body.mode-foto .th-foto { color:var(--yellow); }
         'export.card2.label': `JPG Image Sequence`, 'export.card2.desc': `.jpg frames numbered in sequential order, packed into a .zip file. Drag straight into Premiere, After Effects or DaVinci.`,
         'export.card3.label': `Backup and portability`, 'export.card3.desc': `Export the entire scene folder for backup, or to keep animating on another device.`,
         'about.label': `About the creator`,
-        'about.quote': `"A professional animator with 28 years of experience. I built the app I always wanted to have for animating and teaching animation."`,
+        'about.quote': `"I built the app I always wanted to have for animating and teaching animation."`,
         'about.p1': `Stop Motion MT was developed by <strong style="color:#bbb">Pedro Iuá</strong>, a Brazilian animator. Every feature comes from a real need in professional animation — tested on real hardware, continuously refined in a real production workflow.`,
         'about.p2': `The goal is to democratize stop motion: from a student's first animation to professional-level projects, using the same tools.`,
         'about.meta': `Rio de Janeiro · Brazil · Pedro Iuá · 2026`,
+        'bio.alt': `Portrait of Pedro Iuá, with animation puppets on the shelf behind`,
+        'bio.p1': `Pedro Iuá was born in the state of Rio de Janeiro, in Saquarema, and started out in animation in 1998. He has animated traditional 2D, sand, people, cooked lobster and a whole lot of modeling clay.`,
+        'bio.p2': `In 2019 he released his most recent short film, “Contra-Filé” (14 min), which won awards in Brazil and abroad. He was responsible for the script, direction, cinematography, art direction, puppet making and all of the animation.`,
+        'bio.p3': `From the very beginning he has also been dedicated to teaching animation. His first job was as an assistant at the clay workshop of the Anima Mundi festival, where he learned much of what he knows. He taught in the postgraduate animation program at PUC-Rio, and over the years has given independent courses in animation and puppet making.`,
+        'bio.p4': `He is currently producing his first feature film, <em>As Outras Pessoas</em>, as director, screenwriter, animator and puppet maker.`,
+        'contact.label': `Contact`,
+        'contact.title': `Get <em style="color:var(--yellow)">in touch.</em>`,
+        'contact.p': `Do you have a question, a suggestion or an idea to improve the app? Found a bug? Write to me.`,
         'cta.label': `Available now`,
         'cta.badge1': `✦ Full free version with a maximum resolution of 1280 x 720 px`,
         'cta.badge2': `✦ PRO version, via in-app purchase, to unlock Full HD and 4K resolutions`,
@@ -1897,10 +1954,18 @@ body.mode-foto .th-foto { color:var(--yellow); }
         'export.card2.label': `Secuencia de imágenes .JPG`, 'export.card2.desc': `Frames .jpg numerados en orden secuencial comprimidos en un archivo .zip. Arrastra directamente a Premiere, After FX o DaVinci.`,
         'export.card3.label': `Copia de seguridad y portabilidad`, 'export.card3.desc': `Exporta la carpeta completa de la escena para copia de seguridad o para seguir animando en otro dispositivo.`,
         'about.label': `Sobre el creador`,
-        'about.quote': `"Animador profesional con 28 años de experiencia. Hice la app que siempre quise tener para animar y enseñar animación."`,
+        'about.quote': `"Hice la app que siempre quise tener para animar y enseñar animación."`,
         'about.p1': `Stop Motion MT fue desarrollado por <strong style="color:#bbb">Pedro Iuá</strong>, animador brasileño. Cada función nace de una necesidad real de la animación profesional — probada en hardware real, perfeccionada continuamente en un flujo de trabajo real.`,
         'about.p2': `El objetivo es democratizar el stop motion: desde la primera animación de un estudiante hasta proyectos de nivel profesional, con las mismas herramientas.`,
         'about.meta': `Río de Janeiro · Brasil · Pedro Iuá · 2026`,
+        'bio.alt': `Retrato de Pedro Iuá, con muñecos de animación en el estante del fondo`,
+        'bio.p1': `Pedro Iuá nació en el estado de Río de Janeiro, en Saquarema, y empezó en la animación en 1998. Ha animado 2D tradicional, arena, personas, langosta cocida y mucha plastilina.`,
+        'bio.p2': `En 2019 estrenó su cortometraje más reciente, «Contra-Filé» (14 min), premiado en Brasil y en el extranjero. En él se encargó del guion, la dirección, la fotografía, la dirección de arte, la construcción de los muñecos y toda la animación.`,
+        'bio.p3': `Desde el principio se dedicó también a la enseñanza de la animación. Su primer trabajo fue como monitor en el taller de plastilina del festival Anima Mundi, donde aprendió gran parte de lo que sabe. Fue profesor del posgrado en animación de la PUC-Rio y, a lo largo de los años, ha impartido cursos libres de animación y construcción de muñecos.`,
+        'bio.p4': `Actualmente está produciendo su primer largometraje, <em>As Outras Pessoas</em>, en el que trabaja como director, guionista, animador y constructor de muñecos.`,
+        'contact.label': `Contacto`,
+        'contact.title': `Habla <em style="color:var(--yellow)">conmigo.</em>`,
+        'contact.p': `¿Tienes una duda, una sugerencia o una idea para mejorar la app? ¿Encontraste un error? Escríbeme.`,
         'cta.label': `Disponible ahora`,
         'cta.badge1': `✦ Versión gratuita completa con resolución máxima de 1280 x 720 px`,
         'cta.badge2': `✦ Versión PRO, con compra en la app, para desbloquear resoluciones Full HD y 4K`,
