@@ -412,6 +412,10 @@ section { padding: 6rem 2rem; }
   background: var(--border);
   border: 1px solid var(--border);
 }
+/* Seis cartões: 3, 2 ou 1 coluna, sem sobrar espaço */
+.news-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .news-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .news-grid { grid-template-columns: 1fr; } }
 .feature-card {
   background: var(--bg);
   padding: 2.2rem;
@@ -1005,7 +1009,7 @@ body.mode-foto .th-foto { color:var(--yellow); }
 <!-- HERO -->
 <section class="hero">
   <div class="hero-text">
-    <div class="hero-label">Android · IOS · v1.3</div>
+    <div class="hero-label">Android · IOS · v1.3.1</div>
     <h1 class="hero-title" data-i18n="hero.title">
       Stop Motion<br>
       com controle<br>
@@ -1126,12 +1130,54 @@ body.mode-foto .th-foto { color:var(--yellow); }
   </div>
 </section>
 
-<!-- NOVIDADES v1.3 -->
+<!-- NOVIDADES v1.3.1 e v1.3 -->
 <section id="novidades">
   <div class="features-inner">
     <div class="features-header">
       <div class="section-label" data-i18n="news.label">Novidades</div>
-      <h2 class="section-title" data-i18n="news.title">Novo na versão 1.3.</h2>
+      <h2 class="section-title" data-i18n="news131.title">Novo na versão 1.3.1.</h2>
+    </div>
+    <div class="features-grid news-grid">
+
+      <div class="feature-card">
+        <span class="feature-icon">🎬</span>
+        <div class="feature-name" data-i18n="news131.video.name">Camadas de vídeo</div>
+        <p class="feature-desc" data-i18n="news131.video.desc">Importe vídeos em até três camadas, com vários trechos em cada uma, a partir do início ou do frame atual.</p>
+      </div>
+
+      <div class="feature-card">
+        <span class="feature-icon">📱</span>
+        <div class="feature-name" data-i18n="news131.vertical.name">Modo vertical</div>
+        <p class="feature-desc" data-i18n="news131.vertical.desc">Botões e janelas giram para animar com o aparelho em pé, e a exportação também pode sair na vertical.</p>
+      </div>
+
+      <div class="feature-card">
+        <span class="feature-icon">⌨️</span>
+        <div class="feature-name" data-i18n="news131.keys.name">Atalhos de edição</div>
+        <p class="feature-desc" data-i18n="news131.keys.desc">Com um teclado externo, segure a tecla 7 para ocultar camadas, copiar e colar trechos, gravar áudio e exportar.</p>
+      </div>
+
+      <div class="feature-card">
+        <span class="feature-icon">✏️</span>
+        <div class="feature-name" data-i18n="news131.draw.name">Desenho vetorial</div>
+        <p class="feature-desc" data-i18n="news131.draw.desc">Trave traços, apague pontos e ajuste curvas com mais suavidade.</p>
+      </div>
+
+      <div class="feature-card">
+        <span class="feature-icon">🗂</span>
+        <div class="feature-name" data-i18n="news131.zip.name">Sequência de imagens</div>
+        <p class="feature-desc" data-i18n="news131.zip.desc">Exporte a sequência em ZIP com ou sem os vídeos e as imagens importados.</p>
+      </div>
+
+      <div class="feature-card">
+        <span class="feature-icon">▶️</span>
+        <div class="feature-name" data-i18n="news131.play.name">Play mais leve</div>
+        <p class="feature-desc" data-i18n="news131.play.desc">A qualidade se ajusta ao aparelho, o som está mais preciso e a opção de play fica lembrada em cada cena.</p>
+      </div>
+
+    </div>
+    <div class="features-header" style="margin-top:4rem">
+      <h3 class="section-title" style="font-size:clamp(1.4rem, 2.6vw, 2rem)" data-i18n="news.title">Novo na versão 1.3.</h3>
     </div>
     <div class="features-grid">
 
@@ -1380,9 +1426,9 @@ body.mode-foto .th-foto { color:var(--yellow); }
 <tr><td class="td-key">4</td><td class="td-anim" data-i18n="kbdref.row.flip.anim">Flipar (+ e − seleciona velocidade: 1s, ½s, ¼s)</td><td class="td-foto" data-i18n="kbdref.row.flip.foto">WB — Balanço de branco, no Manual (+ e − seleciona)</td></tr>
 <tr><td class="td-key">5</td><td class="td-anim" data-i18n="kbdref.row.onion.anim">Onion Skin (+ e − ajusta opacidade; 1 seg: Opções de Onion Skin)</td><td class="td-foto" data-i18n="kbdref.row.onion.foto">ISO, no Manual (+ e − seleciona)</td></tr>
 <tr><td class="td-key">6</td><td class="td-anim" data-i18n="kbdref.row.grid.anim">Grid (+ e − muda formato)</td><td class="td-foto" data-i18n="kbdref.row.grid.foto">Velocidade do obturador, no Manual; EV, no Automático (+ e − seleciona)</td></tr>
-<tr><td class="td-key">7</td><td class="td-anim" data-i18n="kbdref.row.editUi.anim">Interface de Edição (abre timeline)</td><td class="td-foto" data-i18n="kbdref.row.editUi.foto">Modo Manual / Automático (segurar 1 s: trava/destrava)</td></tr>
+<tr><td class="td-key">7</td><td class="td-anim" data-i18n="kbdref.row.editUi.anim">Interface de Edição (abre timeline; segurar 1 s: atalhos de edição)</td><td class="td-foto" data-i18n="kbdref.row.editUi.foto">Modo Manual / Automático (segurar 1 s: trava/destrava)</td></tr>
 <tr><td class="td-key">8</td><td class="td-anim" data-i18n="kbdref.row.timelapse.anim">Time-lapse (+ e − ajusta intervalo; 1 seg: opção desligar tela)</td><td class="td-foto" data-i18n="kbdref.row.timelapse.foto">Zoom (+ e − aproxima e afasta; segurar 1 s: trava/destrava)</td></tr>
-<tr><td class="td-key">9</td><td class="td-anim" data-i18n="kbdref.row.duplicate.anim">Duplicar frame (Enter confirma, * cancela; segurar 1 s: Repetir frame)</td><td class="td-foto" data-i18n="kbdref.row.duplicate.foto">Foco (+ e − seleciona; 1 seg: trava/destrava)</td></tr>
+<tr><td class="td-key">9</td><td class="td-anim" data-i18n="kbdref.row.duplicate.anim">Duplicar frame (Enter confirma, / cancela; segurar 1 s: Repetir frame)</td><td class="td-foto" data-i18n="kbdref.row.duplicate.foto">Foco (+ e − seleciona; 1 seg: trava/destrava)</td></tr>
 <tr><td class="td-key">+</td><td class="td-anim" data-i18n="kbdref.row.fpsUp.anim">Aumentar FPS</td><td class="td-foto" data-i18n="kbdref.row.fpsUp.foto">Aumentar parâmetro ativo</td></tr>
 <tr><td class="td-key">−</td><td class="td-anim" data-i18n="kbdref.row.fpsDown.anim">Diminuir FPS</td><td class="td-foto" data-i18n="kbdref.row.fpsDown.foto">Diminuir parâmetro ativo</td></tr>
 <tr><td class="td-key">BS</td><td class="td-anim" data-i18n="kbdref.row.deleteFrame.anim">Apagar frame</td><td class="td-foto" data-i18n="kbdref.row.deleteFrame.foto">Apagar frame</td></tr>
@@ -1702,6 +1748,19 @@ body.mode-foto .th-foto { color:var(--yellow); }
         'shots.live.alt': `Insert Live — capturing frames in the middle of the animation`,
         'shots.live.cap': `<strong>Insert Live</strong>Missing a frame in the middle of the scene? Go to the point you want and hold the Capture button (or the Enter key) for 1 second: the blue border shows that new captures go in right there, with no need to redo what comes after.`,
         'news.label': `What’s new`,
+        'news131.title': `New in version 1.3.1.`,
+        'news131.video.name': `Video layers`,
+        'news131.video.desc': `Import videos on up to three layers, with several clips on each, from the start or from the current frame.`,
+        'news131.vertical.name': `Vertical mode`,
+        'news131.vertical.desc': `Buttons and windows rotate so you can animate with your device upright, and you can export vertically too.`,
+        'news131.keys.name': `Editing shortcuts`,
+        'news131.keys.desc': `With an external keyboard, hold the 7 key to hide layers, copy and paste segments, record audio, and export.`,
+        'news131.draw.name': `Vector drawing`,
+        'news131.draw.desc': `Lock strokes, delete points, and adjust curves more smoothly.`,
+        'news131.zip.name': `Image sequence`,
+        'news131.zip.desc': `Export the ZIP sequence with or without your imported videos and images.`,
+        'news131.play.name': `Lighter playback`,
+        'news131.play.desc': `Quality adapts to your device, sound is more accurate, and the playback option is remembered in each scene.`,
         'news.title': `New in version 1.3.`,
         'news.draw.name': `Vector drawing`,
         'news.draw.desc': `Draw straight lines, curves and freehand strokes over the image to plan the movement. Mark the frames along the path, with an adjustable easing curve. It is only a guide: it does not appear in the exported video.`,
@@ -1774,9 +1833,9 @@ body.mode-foto .th-foto { color:var(--yellow); }
         'kbdref.row.flip.anim': `Flip (+ and − select speed: 1s, ½s, ¼s)`, 'kbdref.row.flip.foto': `WB — White balance, in Manual (+ and − select)`,
         'kbdref.row.onion.anim': `Onion Skin (+ and − adjust opacity; hold 1s: Onion Skin Options)`, 'kbdref.row.onion.foto': `ISO, in Manual (+ and − select)`,
         'kbdref.row.grid.anim': `Grid (+ and − change shape)`, 'kbdref.row.grid.foto': `Shutter speed, in Manual; EV, in Automatic (+ and − select)`,
-        'kbdref.row.editUi.anim': `Edit interface (opens timeline)`, 'kbdref.row.editUi.foto': `Manual / Automatic mode (hold 1s: lock/unlock)`,
+        'kbdref.row.editUi.anim': `Edit interface (opens timeline; hold 1s: editing shortcuts)`, 'kbdref.row.editUi.foto': `Manual / Automatic mode (hold 1s: lock/unlock)`,
         'kbdref.row.timelapse.anim': `Time-lapse (+ and − adjust interval; hold 1s: option to turn off screen)`, 'kbdref.row.timelapse.foto': `Zoom (+ and − zoom in/out; hold 1s: lock/unlock)`,
-        'kbdref.row.duplicate.anim': `Duplicate frame (Enter confirms, * cancels; hold 1s: Hold Frame)`, 'kbdref.row.duplicate.foto': `Focus (+ and − select; hold 1s: lock/unlock)`,
+        'kbdref.row.duplicate.anim': `Duplicate frame (Enter confirms, / cancels; hold 1s: Hold Frame)`, 'kbdref.row.duplicate.foto': `Focus (+ and − select; hold 1s: lock/unlock)`,
         'kbdref.row.fpsUp.anim': `Increase FPS`, 'kbdref.row.fpsUp.foto': `Increase active parameter`,
         'kbdref.row.fpsDown.anim': `Decrease FPS`, 'kbdref.row.fpsDown.foto': `Decrease active parameter`,
         'kbdref.row.deleteFrame.anim': `Delete frame`, 'kbdref.row.deleteFrame.foto': `Delete frame`,
@@ -1855,6 +1914,19 @@ body.mode-foto .th-foto { color:var(--yellow); }
         'shots.live.alt': `Insertar En Vivo — captura de frames en medio de la animación`,
         'shots.live.cap': `<strong>Insertar En Vivo</strong>¿Faltó un frame en medio de la escena? Ve al punto deseado y mantén presionado el botón Capturar (o la tecla Enter) durante 1 segundo: el borde azul indica que las nuevas capturas entran ahí, sin tener que rehacer lo que viene después.`,
         'news.label': `Novedades`,
+        'news131.title': `Nuevo en la versión 1.3.1.`,
+        'news131.video.name': `Capas de vídeo`,
+        'news131.video.desc': `Importa vídeos en hasta tres capas, con varios fragmentos en cada una, desde el inicio o desde el frame actual.`,
+        'news131.vertical.name': `Modo vertical`,
+        'news131.vertical.desc': `Los botones y las ventanas giran para animar con el dispositivo en vertical, y también puedes exportar en vertical.`,
+        'news131.keys.name': `Atajos de edición`,
+        'news131.keys.desc': `Con un teclado externo, mantén pulsada la tecla 7 para ocultar capas, copiar y pegar segmentos, grabar audio y exportar.`,
+        'news131.draw.name': `Dibujo vectorial`,
+        'news131.draw.desc': `Bloquea trazos, elimina puntos y ajusta curvas con más suavidad.`,
+        'news131.zip.name': `Secuencia de imágenes`,
+        'news131.zip.desc': `Exporta la secuencia en ZIP con o sin los vídeos y las imágenes importados.`,
+        'news131.play.name': `Reproducción más ligera`,
+        'news131.play.desc': `La calidad se adapta al dispositivo, el sonido es más preciso y la opción de reproducción se recuerda en cada escena.`,
         'news.title': `Nuevo en la versión 1.3.`,
         'news.draw.name': `Dibujo vectorial`,
         'news.draw.desc': `Traza rectas, curvas y líneas a mano alzada sobre la imagen para planificar el movimiento. Marca los frames a lo largo de la trayectoria, con curva de aceleración ajustable. Es solo una guía: no aparece en el vídeo exportado.`,
@@ -1927,9 +1999,9 @@ body.mode-foto .th-foto { color:var(--yellow); }
         'kbdref.row.flip.anim': `Flip (+ y − seleccionan velocidad: 1 s, ½ s, ¼ s)`, 'kbdref.row.flip.foto': `WB — Balance de blancos, en Manual (+ y − seleccionan)`,
         'kbdref.row.onion.anim': `Onion Skin (+ y − ajustan la opacidad; mantener 1 s: Opciones de Onion Skin)`, 'kbdref.row.onion.foto': `ISO, en Manual (+ y − seleccionan)`,
         'kbdref.row.grid.anim': `Cuadrícula (+ y − cambian el formato)`, 'kbdref.row.grid.foto': `Velocidad de obturador, en Manual; EV, en Automático (+ y − seleccionan)`,
-        'kbdref.row.editUi.anim': `Interfaz de edición (abre la línea de tiempo)`, 'kbdref.row.editUi.foto': `Modo Manual / Automático (mantener 1 s: bloquear/desbloquear)`,
+        'kbdref.row.editUi.anim': `Interfaz de edición (abre la línea de tiempo; mantener 1 s: atajos de edición)`, 'kbdref.row.editUi.foto': `Modo Manual / Automático (mantener 1 s: bloquear/desbloquear)`,
         'kbdref.row.timelapse.anim': `Time-lapse (+ y − ajustan el intervalo; mantener 1 s: opción de apagar pantalla)`, 'kbdref.row.timelapse.foto': `Zoom (+ y − acercan y alejan; mantener 1 s: bloquear/desbloquear)`,
-        'kbdref.row.duplicate.anim': `Duplicar frame (Enter confirma, * cancela; mantener 1 s: Repetir frame)`, 'kbdref.row.duplicate.foto': `Enfoque (+ y − seleccionan; mantener 1 s: bloquear/desbloquear)`,
+        'kbdref.row.duplicate.anim': `Duplicar frame (Enter confirma, / cancela; mantener 1 s: Repetir frame)`, 'kbdref.row.duplicate.foto': `Enfoque (+ y − seleccionan; mantener 1 s: bloquear/desbloquear)`,
         'kbdref.row.fpsUp.anim': `Aumentar FPS`, 'kbdref.row.fpsUp.foto': `Aumentar parámetro activo`,
         'kbdref.row.fpsDown.anim': `Disminuir FPS`, 'kbdref.row.fpsDown.foto': `Disminuir parámetro activo`,
         'kbdref.row.deleteFrame.anim': `Borrar frame`, 'kbdref.row.deleteFrame.foto': `Borrar frame`,
